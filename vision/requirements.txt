@@ -1,0 +1,9 @@
+# Vision & Hardware Control (vision/)
+opencv-python>=4.8.0
+numpy>=1.24.0
+pyserial>=3.5
+gspread>=6.0.0
+
+# Paper Figure Reproduction (analysis/plot_paper_figures.py)
+pandas>=2.0.0
+matplotlib>=3.8.0

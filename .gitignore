@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Arduino / PlatformIO
+*.hex
+*.bin
+*.elf
+.pio/
+
+# KiCad
+fp-info-cache
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bck
+*.bak
+*.lck
+~*.lck
+_autosave-*
+
+# Secrets & local configuration
+credentials.json
+**/credentials.json
+.env
+.env.*
+!.env.example
+!vision/credentials.example.json
+firmware/config.h
+
+# Calibration & raw experimental data (keep curated paper datasets)
+*.csv
+!data/*.csv
+calibration_data.npz
+analysis/output/
+
+# Excluded CAD, simulation, office, and media artifacts
+*.prt
+*.fem
+*.sim
+*.op2
+*.dat
+*.blend
+*.obj
+*.3mf
+*.gcode
+*.docx
+*.pptx
+*.ai
+*.tif
+*.tiff
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
